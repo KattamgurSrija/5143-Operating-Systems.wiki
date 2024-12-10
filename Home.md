@@ -2,7 +2,7 @@
 
 ### 1. Operating System Basics
 
-- **Kernel**: A kernel is a computer program at the core of a computer operating system that generally has complete control over everything in the system. The kernel is also responsible for preventing and mitigating conflicts between different processes. It is the portion of the operating system code that is always resident in memory and facilitates interactions between hardware and software components.
+- **Kernel**: A kernel is a computer program at the core of a computer operating system that generally has complete control over everything in the system. The kernel is also responsible for preventing and mitigating conflicts between different processes. It is the portion of the operating system code that is always resident in memory and facilitates interactions between hardware and software components.![](https://www.google.com/imgres?q=kernel%20in%20operating%20system&imgurl=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20240913102402%2FScreenshot-2024-09-13-102323.png&imgrefurl=https%3A%2F%2Fwww.geeksforgeeks.org%2Fdifference-between-operating-system-and-kernel%2F&docid=Jjip8BBzBtuYYM&tbnid=-FO2RA5gcSAwVM&vet=12ahUKEwjYwc_rhpyKAxWB3MkDHZcCC8UQM3oECGQQAA..i&w=680&h=457&hcb=2&ved=2ahUKEwjYwc_rhpyKAxWB3MkDHZcCC8UQM3oECGQQAA)
 
 - **System Calls**: A system call is a mechanism used by programs to request services from the operating system (OS). In simpler terms, it is a way for a program to interact with the underlying system, such as accessing hardware resources or performing privileged operations.
 
